@@ -5,6 +5,7 @@ import { applyMiddleware, compose, createStore } from 'redux'
 import thunk from 'redux-thunk'
 import App from './components/app/app'
 import Reducers from './reducers'
+require('./components/app/app.scss')
 
 const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose
 const store = createStore(Reducers, composeEnhancers(applyMiddleware(thunk)))

@@ -1,3 +1,18 @@
 import React from 'react'
+import InputLine from '../inputLine/inputLine'
 
-export default () => <div>Hello World</div>
+class App extends React.Component {
+    constructor(props) {
+        super(props)
+    }
+
+    render() {
+        return(
+            <div className="terminal">
+                <InputLine/>
+            </div>
+        )
+    }
+}
+
+export default App
