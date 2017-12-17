@@ -11,12 +11,18 @@
 
     .prefix {
         display: inline-block;
+        
+        .location {
+            margin-right: 3px;
+        }
     }
 
     .content {
         display: inline-block;
         margin-left: 5px;
+    }
 
+    .commandInputContent {
         &:after {
             animation-duration: 2s;
             animation-name: inputLinkBlink;
@@ -25,6 +31,7 @@
             content: "";
             display: inline-block;
             height: 1px;
+            margin-left: 2px;
             width: 10px;
         }
     }

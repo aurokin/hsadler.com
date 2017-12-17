@@ -1,6 +1,7 @@
 @import '../inputLine/inputLine';
 
 html, body, #app {
+    font-family: 'Inconsolata', monospace;
     height: 100%;
     margin: 0;
     width: 100%;
@@ -10,7 +11,7 @@ html, body, #app {
     background-color: #232323;
     color: white;
     border: 10px solid #3a3a3a;
-    min-height: calc(100% - 10px);
-    min-width: calc(100% - 10px);
+    min-height: calc(100% - 40px);
+    min-width: calc(100% - 40px);
     padding: 10px;
 }

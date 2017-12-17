@@ -9,10 +9,10 @@ class InputLine extends React.Component {
         return (
             <div className="inputLine">
                 <div className="prefix">
-                    <span className="location">~ </span>
+                    <span className="location">~</span>
                     <span className="userType">$</span>
                 </div>
-                <div className="content"></div>
+                <div className="content commandInputContent">{this.props.content}</div>
             </div>
         )
     }
