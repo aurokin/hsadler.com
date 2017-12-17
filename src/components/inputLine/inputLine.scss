@@ -5,3 +5,45 @@
 .userType {
     color: #0084ff;
 }
+
+.inputLine {
+    display: block;
+
+    .prefix {
+        display: inline-block;
+    }
+
+    .content {
+        display: inline-block;
+        margin-left: 5px;
+
+        &:after {
+            animation-duration: 2s;
+            animation-name: inputLinkBlink;
+            animation-iteration-count: infinite;
+            background-color: #ffffff;
+            content: "";
+            display: inline-block;
+            height: 1px;
+            width: 10px;
+        }
+    }
+}
+
+@keyframes inputLinkBlink {
+    0% {
+        opacity: 0;
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}

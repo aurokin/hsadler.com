@@ -20,10 +20,8 @@ const config = {
     rules: [
       {test: [/\.eot(\?|$)/, /\.ttf(\?|$)/, /\.woff2?(\?|$)/, /\.png(\?|$)/, /\.gif(\?|$)/, /\.jpe?g(\?|$)/], include: /node_modules/, loader: 'file-loader?name=[name]-[hash].[ext]'},
       {test: [/\.eot(\?|$)/, /\.ttf(\?|$)/, /\.woff2?(\?|$)/, /\.png(\?|$)/, /\.gif(\?|$)/, /\.jpe?g(\?|$)/], exclude: /node_modules/, loader: 'file-loader?name=[name].[ext]'},
-      {test: /\.css$/, use: extractCSS.extract(['css-loader'])},
       {test: /\.(js|jsx)$/, use: 'babel-loader', exclude: /node_modules/},
       {test: /\.pug$/, use: ['pug-loader']},
-      {test: /\.scss$/, use: extractSCSS.extract(['css-loader', 'sass-loader'])},
     ]
   },
   plugins: [
@@ -58,6 +56,11 @@ const config = {
 if (isProd) {
   config.plugins.push(new webpack.DefinePlugin({ 'process.env.NODE_ENV': JSON.stringify('production') }))
   config.plugins.push(new webpack.optimize.UglifyJsPlugin())
+  config.module.rules.push({test: /\.css$/, use: extractCSS.extract(['css-loader'])})
+  config.module.rules.push({test: /\.scss$/, use: extractSCSS.extract(['css-loader', 'sass-loader'])})
+} else {
+  config.module.rules.push({test: /\.css$/, use: ['style-loader', 'css-loader']})
+  config.module.rules.push({test: /\.scss$/, use: ['style-loader', 'css-loader', 'sass-loader']})
 }
 
 module.exports = config

@@ -12,6 +12,7 @@ class InputLine extends React.Component {
                     <span className="location">~ </span>
                     <span className="userType">$</span>
                 </div>
+                <div className="content"></div>
             </div>
         )
     }
