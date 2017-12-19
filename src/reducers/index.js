@@ -1,8 +1,10 @@
 import { combineReducers } from 'redux'
-import { NEW_INPUT, REMOVE_INPUT, SEND_INPUT } from '../actions'
+import { CLEAR_HISTORY, NEW_INPUT, REMOVE_INPUT, SEND_INPUT } from '../actions'
 
 const currentCommand = (state = [], action) => {
     switch(action.type) {
+        case CLEAR_HISTORY:
+            return []
         case NEW_INPUT:
             return [...state, action.input]
         case REMOVE_INPUT:
@@ -16,6 +18,8 @@ const currentCommand = (state = [], action) => {
 
 const sentCommands = (state = [], action) => {
     switch(action.type) {
+        case CLEAR_HISTORY:
+            return []
         case SEND_INPUT:
             return [...state, action.currentCommand]
         default:
@@ -25,6 +29,8 @@ const sentCommands = (state = [], action) => {
 
 const responses = (state = [], action) => {
     switch(action.type) {
+        case CLEAR_HISTORY:
+            return []
         case SEND_INPUT:
             return [...state, action.response]
         default:
