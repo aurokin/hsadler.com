@@ -15,7 +15,6 @@ const SEND_INPUT = 'SEND_INPUT'
 const sendCommand = (currentCommand, response) => ({ type: SEND_INPUT, currentCommand, response })
 
 const getResponse = command => {
-    console.log(Responses)
     const cmd = command.toLowerCase()
     if (Responses.hasOwnProperty(cmd)) {
         return Responses[cmd]
@@ -25,7 +24,6 @@ const getResponse = command => {
 }
 
 const verifyInput = (code, input) => (dispatch, getState) => {
-    console.log(code)
     if (code === backspaceCode) {
         dispatch(removeInput())
     } else if (code === enterCode) {

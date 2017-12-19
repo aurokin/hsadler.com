@@ -5,7 +5,7 @@ import { sentCommandsSelector, responsesSelector } from '../selectors'
 
 const mapStateToProps = state => ({
     sentCommands: sentCommandsSelector(state),
-    responsesSelector: responsesSelector(state),
+    responses: responsesSelector(state),
 })
 
 const mapDispatchToProps = dispatch => ({

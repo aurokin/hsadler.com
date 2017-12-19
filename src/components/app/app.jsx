@@ -22,9 +22,16 @@ class App extends React.Component {
     }
 
     render() {
+        let display = []
+        const sentCommands = this.props.sentCommands.map((sentCommand, index) => <InputLine key={index} commandInput={false} content={sentCommand}/>)
+        const responses = this.props.responses.map((response, index) => <div key={index + sentCommands.length}>{response}</div>)
+
+        sentCommands.forEach((sentCommand, index) => {
+            display = [...display, sentCommand, responses[index]]
+        })
         return(
             <div className="terminal">
-                { this.props.sentCommands.map((sentCommand, index) => <InputLine key={index} commandInput={false} content={sentCommand}/>) }
+                { display }
                 <CommandInputWrapper/>
             </div>
         )
