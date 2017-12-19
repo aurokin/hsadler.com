@@ -12,7 +12,7 @@ class InputLine extends React.Component {
                     <span className="location">~</span>
                     <span className="userType">$</span>
                 </div>
-                <div className="content commandInputContent">{this.props.content}</div>
+                <div className={`content ${this.props.commandInput ? 'commandInputContent' : ''}`}>{this.props.content}</div>
             </div>
         )
     }

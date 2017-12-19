@@ -3,7 +3,7 @@ import Responses from '../responses/responses.json'
 
 const backspaceCode = 8
 const enterCode = 13
-const ignoredInputs = [9, 16, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123]
+const ignoredInputs = [9, 16, 17, 18, 27, 91, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123]
 
 const NEW_INPUT = 'NEW_INPUT'
 const newInput = input => ({ type: NEW_INPUT, input })

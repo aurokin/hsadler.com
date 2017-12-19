@@ -1,5 +1,6 @@
 import React from 'react'
 import CommandInputWrapper from '../../wrappers/commandInputWrapper'
+import InputLine from '../inputLine/inputLine'
 
 class App extends React.Component {
     constructor(props) {
@@ -23,6 +24,7 @@ class App extends React.Component {
     render() {
         return(
             <div className="terminal">
+                { this.props.sentCommands.map((sentCommand, index) => <InputLine key={index} commandInput={false} content={sentCommand}/>) }
                 <CommandInputWrapper/>
             </div>
         )
