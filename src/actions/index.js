@@ -21,11 +21,11 @@ const verifyInput = (code, input) => (dispatch, getState) => {
     if (code === backspaceCode) {
         dispatch(removeInput())
     } else if (code === enterCode) {
-        const command = currentCommandStringSelector(getState()).toLowerCase()
-        if (command === "cls" || command == "clear") {
+        const cmd = currentCommandStringSelector(getState())
+        if (cmd.toLowerCase() === "cls" || cmd.toLowerCase() == "clear") {
             dispatch(clearHistory())
         } else {
-            dispatch(sendCommand(command))
+            dispatch(sendCommand(cmd))
         }
     } else if (!ignoredInputs.includes(code)) {
         dispatch(newInput(input))
