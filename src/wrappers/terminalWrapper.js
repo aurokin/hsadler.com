@@ -1,6 +1,5 @@
 import { connect } from 'react-redux'
-import App from '../components/app/app'
-import { verifyInput } from '../actions'
+import Terminal from '../components/terminal/terminal'
 import { sentCommandsSelector, responsesSelector } from '../selectors'
 
 const mapStateToProps = state => ({
@@ -8,10 +7,8 @@ const mapStateToProps = state => ({
     responses: responsesSelector(state),
 })
 
-const mapDispatchToProps = dispatch => ({
-    verifyInput: (code, input) => dispatch(verifyInput(code, input)),
-})
+const mapDispatchToProps = dispatch => ({})
 
-const TerminalWrapper = connect(mapStateToProps, mapDispatchToProps)(App)
+const TerminalWrapper = connect(mapStateToProps, mapDispatchToProps)(Terminal)
 
 export default TerminalWrapper
