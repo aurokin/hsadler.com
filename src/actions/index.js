@@ -1,5 +1,4 @@
 import { currentCommandStringSelector } from '../selectors'
-import Responses from '../responses/responses.json'
 
 const backspaceCode = 8
 const enterCode = 13
