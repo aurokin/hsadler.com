@@ -15,15 +15,7 @@ const REMOVE_INPUT = 'REMOVE_INPUT'
 const removeInput = () => ({ type: REMOVE_INPUT })
 
 const SEND_INPUT = 'SEND_INPUT'
-const sendCommand = (currentCommand, response) => ({ type: SEND_INPUT, currentCommand, response })
-
-const getResponse = cmd => {
-    if (Responses.hasOwnProperty(cmd)) {
-        return Responses[cmd]
-    } else {
-        return "Unknown Command"
-    }
-}
+const sendCommand = currentCommand => ({ type: SEND_INPUT, currentCommand })
 
 const verifyInput = (code, input) => (dispatch, getState) => {
     if (code === backspaceCode) {
@@ -33,7 +25,7 @@ const verifyInput = (code, input) => (dispatch, getState) => {
         if (command === "cls" || command == "clear") {
             dispatch(clearHistory())
         } else {
-            dispatch(sendCommand(command, getResponse(command)))
+            dispatch(sendCommand(command))
         }
     } else if (!ignoredInputs.includes(code)) {
         dispatch(newInput(input))

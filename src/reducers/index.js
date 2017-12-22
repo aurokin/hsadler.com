@@ -27,19 +27,7 @@ const sentCommands = (state = [], action) => {
     }
 }
 
-const responses = (state = [], action) => {
-    switch(action.type) {
-        case CLEAR_HISTORY:
-            return []
-        case SEND_INPUT:
-            return [...state, action.response]
-        default:
-            return state
-    }
-}
-
 export default combineReducers({
     currentCommand,
     sentCommands,
-    responses,
 })

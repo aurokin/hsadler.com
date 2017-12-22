@@ -1,10 +1,9 @@
 import { connect } from 'react-redux'
 import Terminal from '../components/terminal/terminal'
-import { sentCommandsSelector, responsesSelector } from '../selectors'
+import { sentCommandsSelector } from '../selectors'
 
 const mapStateToProps = state => ({
     sentCommands: sentCommandsSelector(state),
-    responses: responsesSelector(state),
 })
 
 const mapDispatchToProps = dispatch => ({})
