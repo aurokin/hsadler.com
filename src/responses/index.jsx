@@ -11,11 +11,13 @@ class ResponseRouter extends React.Component {
             "feelsbadman": <FeelsBadMan/>,
             "'help'": <HelpTease/>
         }
+
+        this.commands = [...Object.keys(this.responses), "cls", "clear", "help"].sort().join(" ")
     }
 
     findCorrectResponse() {
         if (this.props.cmd.toLowerCase() === "help") {
-            return <Help commands={Object.keys(this.responses).join(" ")}/>
+            return <Help commands={this.commands}/>
         } else if (this.responses.hasOwnProperty(this.props.cmd.toLowerCase())) {
             return this.responses[this.props.cmd.toLowerCase()]
         } else {
