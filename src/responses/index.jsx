@@ -1,4 +1,5 @@
 import React from 'react'
+import Blog from '../blogs'
 import FeelsBadMan from './feelsBadMan'
 import Twiggle from './twiggle'
 
@@ -9,6 +10,7 @@ class ResponseRouter extends React.Component {
         this.findCorrectResponse = this.findCorrectResponse.bind(this)
 
         this.responses = {
+            "blog": <Blog/>,
             "feelsbadman": <FeelsBadMan/>,
             "'help'": <HelpTease/>,
             "twiggle": <Twiggle/>,
