@@ -1,8 +1,8 @@
 import React from 'react'
 
-export default cmd => {
+export default (cmd, id) => {
     switch(cmd.toLowerCase()) {
         default:
-            return <div>Hiya!</div>
+            return <div key={`${id}r`}>Hiya!</div>
     }
 }

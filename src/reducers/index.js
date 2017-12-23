@@ -1,4 +1,5 @@
 import { combineReducers } from 'redux'
+import shortid from 'shortid'
 import { CLEAR_HISTORY, NEW_INPUT, REMOVE_INPUT, SEND_INPUT } from '../actions'
 
 const currentCommand = (state = [], action) => {
@@ -21,7 +22,7 @@ const sentCommands = (state = [], action) => {
         case CLEAR_HISTORY:
             return []
         case SEND_INPUT:
-            return [...state, action.currentCommand]
+            return [...state, { id: shortid.generate(), command: action.currentCommand }]
         default:
             return state
     }

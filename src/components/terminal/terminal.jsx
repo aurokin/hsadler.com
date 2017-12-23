@@ -9,8 +9,8 @@ class Terminal extends React.Component {
     }
 
     render() {
-        const sentCommands = this.props.sentCommands.map((sentCommand, index) => <InputLine key={index} commandInput={false} content={sentCommand}/>)
-        const responses = this.props.sentCommands.map((sentCommand, index) => Responses(sentCommand))
+        const sentCommands = this.props.sentCommands.map(({ id, command }) => <InputLine key={id} commandInput={false} content={command}/>)
+        const responses = this.props.sentCommands.map(({ id, command }) => Responses(command, id))
 
         return(
             <div className="terminal">
