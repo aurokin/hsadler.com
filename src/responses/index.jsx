@@ -10,6 +10,7 @@ class ResponseRouter extends React.Component {
         this.responses = {
             "abc": <Abc/>,
             "feelsbadman": <FeelsBadMan/>,
+            "'help'": <HelpTease/>
         }
     }
 
@@ -30,6 +31,7 @@ class ResponseRouter extends React.Component {
 
 const Abc = () => <div>Abcdefg</div>
 const Help = ({ commands }) => <div>Available Commands: { commands }</div>
+const HelpTease = () => <div>You don't need the quotes 😉</div>
 const Unknown = () => <div>If you are looking for guidance, 'help' will guide you!</div>
 
 export default ResponseRouter
