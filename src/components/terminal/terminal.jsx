@@ -20,8 +20,8 @@ class Terminal extends React.Component {
 
     render() {
         const display = []
-        this.props.sentCommands.forEach(({ id, command }) => {
-            display.push(<InputLine key={id} commandInput={false} content={command}/>)
+        this.props.sentCommands.forEach(({ id, command, hidden }) => {
+            display.push(<InputLine key={id} commandInput={false} content={command} hidden={hidden}/>)
             display.push(<ResponseRouter key={`${id}r`} cmd={command}/>)
         })
 

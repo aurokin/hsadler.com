@@ -7,7 +7,7 @@ class InputLine extends React.Component {
 
     render() {
         return (
-            <div className="inputLine">
+            <div className={`inputLine ${this.props.hidden ? 'hidden' : ''}`}>
                 <div className="prefix">
                     <span className="location">~</span>
                     <span className="userType">$</span>

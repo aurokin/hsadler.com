@@ -1,5 +1,7 @@
 @import '../inputLine/inputLine';
 @import '../terminal/terminal';
+@import '../../responses/responses';
+@import '../../responses/splash';
 @import '../../responses/twiggle';
 
 html, body, #app, .appWrapper {
@@ -25,4 +27,8 @@ ul {
 
 div, p, span {
     word-wrap: normal;
+}
+
+.hidden {
+    display: none !important;
 }

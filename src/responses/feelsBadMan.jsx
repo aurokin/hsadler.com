@@ -1,7 +1,7 @@
 import React from 'react'
 
 const FeelsBadMan = () => (
-    <div>
+    <div className="ascii feelsBadMan">
         <div> __________████████_____██████</div>
         <div>_________█░░░░░░░░██_██░░░░░░█</div>
         <div>________█░░░░░░░░░░░█░░░░░░░░░█</div>
