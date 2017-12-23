@@ -14,7 +14,9 @@ class ResponseRouter extends React.Component {
     }
 
     findCorrectResponse() {
-        if (this.responses.hasOwnProperty(this.props.cmd.toLowerCase())) {
+        if (this.props.cmd.toLowerCase() === "help") {
+            return <Help commands={Object.keys(this.responses).join(" ")}/>
+        } else if (this.responses.hasOwnProperty(this.props.cmd.toLowerCase())) {
             return this.responses[this.props.cmd.toLowerCase()]
         } else {
             return <Unknown/>
@@ -27,6 +29,7 @@ class ResponseRouter extends React.Component {
 }
 
 const Abc = () => <div>Abcdefg</div>
+const Help = ({ commands }) => <div>Available Commands: { commands }</div>
 const Unknown = () => <div>If you are looking for guidance, 'help' will guide you!</div>
 
 export default ResponseRouter
