@@ -6,6 +6,16 @@ import ResponseRouter from '../../responses'
 class Terminal extends React.Component {
     constructor(props) {
         super(props)
+
+        this.scrollToBottom = this.scrollToBottom.bind(this)
+    }
+
+    scrollToBottom() {
+        this.hb.scrollIntoView({ behavior: "smooth" })
+    }
+
+    componentDidUpdate() {
+        this.scrollToBottom()
     }
 
     render() {
@@ -19,6 +29,7 @@ class Terminal extends React.Component {
             <div className="terminal">
                 { display }
                 <CommandInputWrapper/>
+                <div className="hiddenBottom" ref={hb => { this.hb = hb }}></div>
             </div>
         )
     }
