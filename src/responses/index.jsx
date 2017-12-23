@@ -1,6 +1,7 @@
 import React from 'react'
 import Blog from '../blogs'
 import FeelsBadMan from './feelsBadMan'
+import Thinking from './thinking/thinking'
 import Twiggle from './twiggle'
 import Splash from './splash'
 
@@ -15,6 +16,7 @@ class ResponseRouter extends React.Component {
             "feelsbadman": <FeelsBadMan/>,
             "'help'": <HelpTease/>,
             "splash": <Splash/>,
+            "thinking": <Thinking/>,
             "twiggle": <Twiggle/>,
         }
 
