@@ -1,4 +1,5 @@
 import React from 'react'
+import FeelsBadMan from './feelsBadMan'
 
 class ResponseRouter extends React.Component {
     constructor(props) {
@@ -7,7 +8,8 @@ class ResponseRouter extends React.Component {
         this.findCorrectResponse = this.findCorrectResponse.bind(this)
 
         this.responses = {
-            "abc": <Abc/> 
+            "abc": <Abc/>,
+            "feelsbadman": <FeelsBadMan/>,
         }
     }
 
