@@ -9,13 +9,15 @@ class Terminal extends React.Component {
     }
 
     render() {
-        const sentCommands = this.props.sentCommands.map(({ id, command }) => <InputLine key={id} commandInput={false} content={command}/>)
-        const responses = this.props.sentCommands.map(({ id, command }) => Responses(command, id))
+        const display = []
+        this.props.sentCommands.forEach(({ id, command }) => {
+            display.push(<InputLine key={id} commandInput={false} content={command}/>)
+            display.push(Responses(command, id))
+        })
 
         return(
             <div className="terminal">
-                { sentCommands }
-                { responses }
+                { display }
                 <CommandInputWrapper/>
             </div>
         )
