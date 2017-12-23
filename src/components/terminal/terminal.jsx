@@ -1,7 +1,7 @@
 import React from 'react'
 import CommandInputWrapper from '../../wrappers/commandInputWrapper'
 import InputLine from '../inputLine/inputLine'
-import Responses from '../../responses'
+import ResponseRouter from '../../responses'
 
 class Terminal extends React.Component {
     constructor(props) {
@@ -12,7 +12,7 @@ class Terminal extends React.Component {
         const display = []
         this.props.sentCommands.forEach(({ id, command }) => {
             display.push(<InputLine key={id} commandInput={false} content={command}/>)
-            display.push(Responses(command, id))
+            display.push(<ResponseRouter key={`${id}r`} cmd={command}/>)
         })
 
         return(
