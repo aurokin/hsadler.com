@@ -1,9 +1,18 @@
 .twigglePanel {
+    align-items: center;
     display: flex;
     margin: 10px 0px;
 
     .picture {
-        height: 300px;
         width: 225px;
+    }
+
+    .content {
+        margin: 0 0 0 5px;
+        width: calc(100% - 235px);
+
+        span {
+            font-weight: bold;
+        }
     }
 }

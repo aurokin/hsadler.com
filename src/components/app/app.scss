@@ -12,3 +12,17 @@ html, body, #app, .appWrapper {
 img {
     border: 2px solid #ffffff;
 }
+
+p {
+    display: inline-block;
+    margin: 0
+}
+
+ul {
+    margin: 0;
+    padding: 0 0 0 15px;
+}
+
+div, p, span {
+    word-wrap: normal;
+}
