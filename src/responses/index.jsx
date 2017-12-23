@@ -1,5 +1,6 @@
 import React from 'react'
 import FeelsBadMan from './feelsBadMan'
+import Twiggle from './twiggle'
 
 class ResponseRouter extends React.Component {
     constructor(props) {
@@ -9,7 +10,8 @@ class ResponseRouter extends React.Component {
 
         this.responses = {
             "feelsbadman": <FeelsBadMan/>,
-            "'help'": <HelpTease/>
+            "'help'": <HelpTease/>,
+            "twiggle": <Twiggle/>,
         }
 
         this.commands = [...Object.keys(this.responses), "cls", "clear", "help"].sort().join(" ")
