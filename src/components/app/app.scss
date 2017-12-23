@@ -1,9 +1,9 @@
 @import '../inputLine/inputLine';
 @import '../terminal/terminal';
 @import '../../responses/responses';
-@import '../../responses/splash';
+@import '../../responses/splash/splash';
 @import '../../responses/thinking/thinking';
-@import '../../responses/twiggle';
+@import '../../responses/twiggle/twiggle';
 
 html, body, #app, .appWrapper {
     font-family: 'Inconsolata', monospace;

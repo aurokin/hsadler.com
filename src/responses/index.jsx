@@ -2,8 +2,8 @@ import React from 'react'
 import Blog from '../blogs'
 import FeelsBadMan from './feelsBadMan'
 import Thinking from './thinking/thinking'
-import Twiggle from './twiggle'
-import Splash from './splash'
+import Twiggle from './twiggle/twiggle'
+import Splash from './splash/splash'
 
 class ResponseRouter extends React.Component {
     constructor(props) {
