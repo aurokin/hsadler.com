@@ -24,10 +24,15 @@ class ResponseRouter extends React.Component {
     }
 
     findCorrectResponse() {
-        if (this.props.cmd.toLowerCase() === "help") {
+        const cmd = this.props.cmd.toLowerCase()
+
+        if (cmd === "help") {
             return <Help commands={this.commands}/>
-        } else if (this.responses.hasOwnProperty(this.props.cmd.toLowerCase())) {
-            return this.responses[this.props.cmd.toLowerCase()]
+        } else if (this.responses.hasOwnProperty(cmd)) {
+            return this.responses[cmd]
+        } else if (cmd.includes('blog')) {
+            console.log(cmd)
+            return <Unknown/>
         } else {
             return <Unknown/>
         }
