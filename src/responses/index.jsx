@@ -31,8 +31,9 @@ class ResponseRouter extends React.Component {
         } else if (this.responses.hasOwnProperty(cmd)) {
             return this.responses[cmd]
         } else if (cmd.includes('blog')) {
-            console.log(cmd)
-            return <Unknown/>
+            const cmdSplit = cmd.split(" ")
+            const id = cmdSplit[cmdSplit.length - 1]
+            return <Blog id={id}/>
         } else {
             return <Unknown/>
         }
