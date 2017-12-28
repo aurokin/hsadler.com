@@ -4,8 +4,8 @@ const htmlWebpackPlugin = require('html-webpack-plugin')
 const webpack = require('webpack')
 const path = require('path')
 
-const extractCSS = new extractTextPlugin('library.[hash].css')
-const extractSCSS = new extractTextPlugin('app.[hash].css')
+const extractCSS = new extractTextPlugin('library.[chunkhash].css')
+const extractSCSS = new extractTextPlugin('app.[chunkhash].css')
 const isProd = process.env.NODE_ENV === 'production'
 
 const config = {
@@ -13,7 +13,7 @@ const config = {
     bundle: path.resolve(__dirname, 'src/init.jsx')
   },
   output: {
-    filename: "[name].[hash].js",
+    filename: "[name].[chunkhash].js",
     path: path.resolve(__dirname, 'build')
   },
   module: {
@@ -31,20 +31,10 @@ const config = {
     new copyWebpackPlugin([{ from: path.resolve(__dirname, 'src/images'), to: 'images' }]),
     extractCSS,
     extractSCSS,
-    new webpack.optimize.CommonsChunkPlugin({
-      name: 'vendor',
-      minChunks: function (module) {
-          return module.context && module.context.indexOf('node_modules') !== -1;
-      }
-    }),
-    new webpack.optimize.CommonsChunkPlugin({ 
-        name: 'manifest'
-    })
   ],
   resolve: {
     extensions: ['.css', '.js', '.jsx']
   },
-  devtool: isProd ? "source-map": "cheap-module-eval-source-map",
   devServer: {
     contentBase: 'app',
     port: 3000,
@@ -56,11 +46,22 @@ const config = {
 if (isProd) {
   config.plugins.push(new webpack.DefinePlugin({ 'process.env.NODE_ENV': JSON.stringify('production') }))
   config.plugins.push(new webpack.optimize.UglifyJsPlugin())
+  config.plugins.push(new webpack.HashedModuleIdsPlugin())
+  config.plugins.push(new webpack.optimize.CommonsChunkPlugin({
+    name: 'vendor',
+    minChunks: module => module.context && module.context.indexOf('node_modules') !== -1
+  }))
+  config.plugins.push(new webpack.optimize.CommonsChunkPlugin({ name: 'manifest' }))
+
   config.module.rules.push({test: /\.css$/, use: extractCSS.extract(['css-loader'])})
   config.module.rules.push({test: /\.scss$/, use: extractSCSS.extract(['css-loader', 'sass-loader'])})
+
+  config.devtool = "source-map"
 } else {
   config.module.rules.push({test: /\.css$/, use: ['style-loader', 'css-loader']})
   config.module.rules.push({test: /\.scss$/, use: ['style-loader', 'css-loader', 'sass-loader']})
+  config.output.filename = "[name].[hash].js"
+  config.devtool = "cheap-module-eval-source-map"
 }
 
 module.exports = config
