@@ -6,19 +6,19 @@ class Blog extends React.Component {
     constructor(props) {
         super(props)
 
-        this.blogPosts = [
-            HelloWorld
-        ]
+        this.blogPosts = {
+            "1": HelloWorld
+        }
 
         this.findPost = this.findPost.bind(this)
     }
 
     findPost() {
-        if (this.props.id === undefined || this.props.id === null || this.blogPosts[this.props.id] === undefined) {
-            return <BlogSplash blogPosts={this.blogPosts}/>
-        } else {
+        if (this.blogPosts.hasOwnProperty(this.props.id)) {
             const post = this.blogPosts[this.props.id]
             return <BlogPost content={post.content} date={post.date} title={post.title}/>
+        } else {
+            return <BlogSplash blogPosts={this.blogPosts}/>
         }
     }
 
@@ -28,7 +28,9 @@ class Blog extends React.Component {
 }
 
 const BlogSplash = ({ blogPosts }) => {
-    const posts = blogPosts.map((blogPost, index) => (<div key={blogPost.title}>{index}) {blogPost.title}</div>))
+    const posts = Object.keys(blogPosts)
+        .map(index => ({ ...blogPosts[index], id: index }))
+        .map(blogPost => <div key={blogPost.title}>{blogPost.id}) {blogPost.title}</div>)
 
     return (
         <div>
