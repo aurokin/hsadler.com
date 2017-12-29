@@ -1,5 +1,5 @@
 import React from 'react'
-import Blog from '../blogs'
+import Blogs from '../blogs'
 import ContactMe from './contactMe/contactMe'
 import FeelsBadMan from './feelsBadMan'
 import Hunter from './hunter/hunter'
@@ -15,7 +15,7 @@ class ResponseRouter extends React.Component {
         this.findCorrectResponse = this.findCorrectResponse.bind(this)
 
         this.responses = {
-            "blog": <Blog/>,
+            "blogs": <Blogs/>,
             "contactme": <ContactMe/>,
             "feelsbadman": <FeelsBadMan/>,
             "'help'": <HelpTease/>,
@@ -36,10 +36,10 @@ class ResponseRouter extends React.Component {
             return <Help commands={this.commands}/>
         } else if (this.responses.hasOwnProperty(cmd)) {
             return this.responses[cmd]
-        } else if (cmd.includes('blog')) {
+        } else if (cmd.includes('blogs')) {
             const cmdSplit = cmd.split(" ")
             const id = cmdSplit[cmdSplit.length - 1]
-            return <Blog id={id}/>
+            return <Blogs id={id}/>
         } else if (cmd.includes('projects')) {
             const cmdSplit = cmd.split(" ")
             const id = cmdSplit[cmdSplit.length - 1]
