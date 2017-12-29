@@ -18,8 +18,8 @@ const config = {
   },
   module: {
     rules: [
-      {test: [/\.eot(\?|$)/, /\.ttf(\?|$)/, /\.woff2?(\?|$)/, /\.png(\?|$)/, /\.gif(\?|$)/, /\.jpe?g(\?|$)/], include: /node_modules/, loader: 'file-loader?name=[name]-[hash].[ext]'},
-      {test: [/\.eot(\?|$)/, /\.ttf(\?|$)/, /\.woff2?(\?|$)/, /\.png(\?|$)/, /\.gif(\?|$)/, /\.jpe?g(\?|$)/], exclude: /node_modules/, loader: 'file-loader?name=[name].[ext]'},
+      {test: [/\.png(\?|$)/, /\.gif(\?|$)/, /\.jpe?g(\?|$)/], loader: 'file-loader?name=[name]-[hash].[ext]'},
+      {test: /.(ttf|otf|eot|svg|woff(2)?)(\?[a-z0-9]+)?$/, loader: 'file-loader?name=[name]-[hash].[ext]'},
       {test: /\.(js|jsx)$/, use: 'babel-loader', exclude: /node_modules/},
       {test: /\.pug$/, use: ['pug-loader']},
     ]

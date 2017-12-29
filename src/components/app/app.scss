@@ -1,6 +1,10 @@
+$fa-font-path: "~font-awesome/fonts";
+@import '~font-awesome/scss/font-awesome.scss';
+
 @import '../inputLine/inputLine';
 @import '../terminal/terminal';
 @import '../../responses/responses';
+@import '../../responses/contactMe/contactMe';
 @import '../../responses/splash/splash';
 @import '../../responses/thinking/thinking';
 @import '../../responses/twiggle/twiggle';
@@ -14,6 +18,10 @@ html, body, #app, .appWrapper {
 
 img {
     border: 2px solid #ffffff;
+}
+
+a, a:link, a:visited, a:active, a:hover {
+    color: #007cff;
 }
 
 p {
