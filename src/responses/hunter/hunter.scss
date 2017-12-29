@@ -1,0 +1,23 @@
+.hunter {
+    align-items: center;
+    display: flex;
+    margin: 10px 0px;
+
+    .picture {
+        height: 478px;
+        width: 300px;
+    }
+
+    .content {
+        margin: 0 0 0 10px;
+        width: calc(100% - 320px);
+
+        span {
+            font-weight: bold;
+        }
+
+        .opener, .programming {
+            margin: 0 0 10px 0;
+        }
+    }
+}

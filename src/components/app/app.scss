@@ -5,6 +5,7 @@ $fa-font-path: "~font-awesome/fonts";
 @import '../terminal/terminal';
 @import '../../responses/responses';
 @import '../../responses/contactMe/contactMe';
+@import '../../responses/hunter/hunter';
 @import '../../responses/splash/splash';
 @import '../../responses/thinking/thinking';
 @import '../../responses/twiggle/twiggle';
@@ -25,8 +26,8 @@ a, a:link, a:visited, a:active, a:hover {
 }
 
 p {
-    display: inline-block;
-    margin: 0
+    display: block;
+    margin: 0 0 2px 0;
 }
 
 ul {

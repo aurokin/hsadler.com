@@ -17,7 +17,9 @@ const Twiggle = () => (
             </ul>
             <div>
                 <div><span>Special Notes</span></div>
-                <p>The vet says he is part maine coon but i'm not sure. Sometimes he plays fetch, sometimes he doesn't. The vet also said hes at his target weight, but i'm also not sure about that.</p>
+                <p>The vet says he is part maine coon but i'm not sure.</p>
+                <p>Sometimes he plays fetch, sometimes he doesn't.</p>
+                <p>The vet also said hes at his target weight, but i'm also not sure about that.</p>
             </div>
         </div>
     </div>
