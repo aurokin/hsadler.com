@@ -2,7 +2,7 @@ import React from 'react'
 import BlogPost from './blogPost'
 import HelloWorld from './helloWorld'
 
-class Blog extends React.Component {
+class Blogs extends React.Component {
     constructor(props) {
         super(props)
 
@@ -41,4 +41,4 @@ const BlogSplash = ({ blogPosts }) => {
     )
 }
 
-export default Blog
+export default Blogs
