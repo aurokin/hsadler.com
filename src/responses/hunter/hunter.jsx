@@ -19,8 +19,10 @@ const Hunter = () => (
             </div>
             <div className="videoGames">
                 <p>I enjoy playing games of all types, but my favorites are Blizzard and Nintendo games.</p>
-                <p>World of Warcraft has been a part of my life since 2005, and I've raided with HC since WoD.</p>
-                <p>I'm an Officer in HC, I play Balance Druid, and in ToS we finished US 26th.</p>
+                <p>World of Warcraft has been a part of my life since 2005, and I've raided with <a href="http://healerchat.com/#/">HC</a> since WoD.</p>
+                <p>During WoD I used to push CM times, mostly playing Blood DK, Brewmaster Monk, and Hunter</p>
+                <p>In Legion I mostly focus on Raiding, as an Officer in <a href="http://healerchat.com/#/">HC</a> but I also wrote <a href="https://www.curseforge.com/wow/addons/gottagofast">GottaGoFast</a></p>
+                <p>For raiding i've played Balance Druid since Highmaul but as raid group we finished ToS finished at US 26th.</p>
                 <p>In the past i've also competitevely played Melee, Project M, and Speedran OOT.</p>
             </div>
         </div>
