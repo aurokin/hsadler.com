@@ -1,11 +1,13 @@
 import React from 'react'
+import Healerchat from './healerchat'
+import Project from './project'
 
 class Projects extends React.Component {
     constructor(props) {
         super(props)
 
         this.projects = {
-            "1": {}
+            "1": Healerchat,
         }
 
         this.findProject = this.findProject.bind(this)
@@ -14,9 +16,9 @@ class Projects extends React.Component {
     findProject() {
         if (this.projects.hasOwnProperty(this.props.id)) {
             const project = this.projects[this.props.id]
-            return <BlogPost content={project.content} date={project.date} title={project.title}/>
+            return <Project content={project.content} date={project.date} title={project.title}/>
         } else {
-            return <BlogSplash projects={this.projects}/>
+            return <ProjectsSplash projects={this.projects}/>
         }
     }
 
@@ -26,13 +28,13 @@ class Projects extends React.Component {
 }
 
 const ProjectsSplash = ({ projects }) => {
-    const projects = Object.keys(projects)
+    const projectsMapped = Object.keys(projects)
         .map(index => ({ ...projects[index], id: index }))
         .map(project => <div key={project.title}>{project.id}) {project.title}</div>)
 
     return (
         <div>
-            { projects }
+            { projectsMapped }
             <div>Enter Project Id With Command, Example 'projects 1'</div>
         </div>
     )

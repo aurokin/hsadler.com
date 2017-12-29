@@ -3,6 +3,7 @@ import Blog from '../blogs'
 import ContactMe from './contactMe/contactMe'
 import FeelsBadMan from './feelsBadMan'
 import Hunter from './hunter/hunter'
+import Projects from '../projects'
 import Thinking from './thinking/thinking'
 import Twiggle from './twiggle/twiggle'
 import Splash from './splash/splash'
@@ -19,6 +20,7 @@ class ResponseRouter extends React.Component {
             "feelsbadman": <FeelsBadMan/>,
             "'help'": <HelpTease/>,
             "hunter": <Hunter/>,
+            "projects": <Projects/>,
             "splash": <Splash/>,
             "thinking": <Thinking/>,
             "twiggle": <Twiggle/>,
@@ -38,6 +40,10 @@ class ResponseRouter extends React.Component {
             const cmdSplit = cmd.split(" ")
             const id = cmdSplit[cmdSplit.length - 1]
             return <Blog id={id}/>
+        } else if (cmd.includes('projects')) {
+            const cmdSplit = cmd.split(" ")
+            const id = cmdSplit[cmdSplit.length - 1]
+            return <Projects id={id}/>
         } else {
             return <Unknown/>
         }
