@@ -4,6 +4,7 @@ import ContactMe from './contactMe/contactMe'
 import FeelsBadMan from './feelsBadMan'
 import Hunter from './hunter/hunter'
 import Projects from '../projects'
+import Resume from './resume/resume'
 import Thinking from './thinking/thinking'
 import Twiggle from './twiggle/twiggle'
 import Splash from './splash/splash'
@@ -21,6 +22,7 @@ class ResponseRouter extends React.Component {
             "'help'": <HelpTease/>,
             "hunter": <Hunter/>,
             "projects": <Projects/>,
+            "resume": <Resume/>,
             "splash": <Splash/>,
             "thinking": <Thinking/>,
             "twiggle": <Twiggle/>,

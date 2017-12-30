@@ -1,0 +1,21 @@
+.resume {
+    .title {
+        font-weight: bold;
+    }
+
+    .resumeSection {
+        .name {
+            font-weight: bold;
+        }
+
+        .information {
+            font-style: italic;
+        }
+    }
+
+    .opener, .title, .resumeSection {
+        margin: 0 0 5px 0;
+    }
+
+    margin: 0 0 5px 0;
+}
