@@ -1,7 +1,7 @@
 import React from 'react'
 
 const content = [
-    <p key={1}>GottaGoFast is a WoW Mythic+ AddOn, written in lua</p>,
+    <p key={1}>GottaGoFast is a WoW Mythic+ AddOn, written in Lua on top of Ace3</p>,
     <p key={2}>The original addon stems from a WeakAura I re-wrote during WoD</p>,
     <p key={3}>After testing throughout Legion Beta it was one of the first Mythic+ AddOns available</p>,
     <p key={4}>Its ability to count deaths, show +2/+3 timers, and display mob count in tooltips are all notable features</p>,

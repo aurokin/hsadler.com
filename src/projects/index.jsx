@@ -1,6 +1,7 @@
 import React from 'react'
 import GottaGoFast from './gottaGoFast'
 import HcBot from './hcBot'
+import HcToolkit from './hcToolkit'
 import Healerchat from './healerchat'
 import HSadler from './hsadler'
 import Project from './project'
@@ -12,8 +13,9 @@ class Projects extends React.Component {
         this.projects = {
             "1": GottaGoFast,
             "2": HcBot,
-            "3": Healerchat,
-            "4": HSadler,
+            "3": HcToolkit,
+            "4": Healerchat,
+            "5": HSadler,
         }
 
         this.findProject = this.findProject.bind(this)
