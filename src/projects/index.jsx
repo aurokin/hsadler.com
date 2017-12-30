@@ -1,4 +1,5 @@
 import React from 'react'
+import GottaGoFast from './gottaGoFast'
 import Healerchat from './healerchat'
 import Project from './project'
 
@@ -7,7 +8,8 @@ class Projects extends React.Component {
         super(props)
 
         this.projects = {
-            "1": Healerchat,
+            "1": GottaGoFast,
+            "2": Healerchat,
         }
 
         this.findProject = this.findProject.bind(this)
