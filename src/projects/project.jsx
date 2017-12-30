@@ -1,8 +1,8 @@
 import React from 'react'
 
-const Project = ({ content, title }) => (
+const Project = ({ code, content, title, url }) => (
     <div className="project">
-        <div className="title">{ title }</div>
+        <div className="title"><a href={ url }>{ title }</a> <a href={ code }><i className="fa fa-gitlab" aria-hidden="true"></i></a></div>
         { content }
     </div>
 )

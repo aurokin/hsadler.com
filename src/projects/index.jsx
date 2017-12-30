@@ -16,7 +16,7 @@ class Projects extends React.Component {
     findProject() {
         if (this.projects.hasOwnProperty(this.props.id)) {
             const project = this.projects[this.props.id]
-            return <Project content={project.content} date={project.date} title={project.title}/>
+            return <Project code={project.code} content={project.content} title={project.title} url={project.url}/>
         } else {
             return <ProjectsSplash projects={this.projects}/>
         }

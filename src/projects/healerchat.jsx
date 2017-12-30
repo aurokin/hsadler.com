@@ -5,8 +5,10 @@ const content = [
 ]
 
 const Healerchat = {
+    code: "https://gitlab.com/hsadler/hc",
     content,
-    title: "HealerChat.com"
+    title: "HealerChat.com",
+    url: "http://healerchat.com",
 }
 
 export default Healerchat
