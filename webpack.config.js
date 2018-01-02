@@ -58,6 +58,7 @@ if (isProd) {
 
   config.devtool = "source-map"
 } else {
+  config.plugins.push(new webpack.NamedModulesPlugin())
   config.module.rules.push({test: /\.css$/, use: ['style-loader', 'css-loader']})
   config.module.rules.push({test: /\.scss$/, use: ['style-loader', 'css-loader', 'sass-loader']})
   config.output.filename = "[name].[hash].js"
