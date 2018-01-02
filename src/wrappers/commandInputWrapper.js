@@ -1,11 +1,11 @@
 import { connect } from 'react-redux'
 import InputLine from '../components/inputLine/inputLine'
-import { currentCommandStringSelector } from '../selectors'
+import { currentCommandSelector } from '../selectors'
 import { newInput, submitInput } from '../actions'
 
 const mapStateToProps = state => ({
     commandInput: true,
-    content: currentCommandStringSelector(state),
+    content: currentCommandSelector(state),
 })
 
 const mapDispatchToProps = dispatch => ({

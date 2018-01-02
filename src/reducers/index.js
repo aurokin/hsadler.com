@@ -1,6 +1,6 @@
 import { combineReducers } from 'redux'
 import shortid from 'shortid'
-import { CLEAR_HISTORY, NEW_INPUT, SEND_INPUT } from '../actions'
+import { CLEAR_HISTORY, NEW_INPUT, SEND_COMMAND } from '../actions'
 
 const buildCommand = (command, hidden) => ({ id: shortid.generate(), command, hidden })
 
@@ -10,7 +10,7 @@ const currentCommand = (state = "", action) => {
             return ""
         case NEW_INPUT:
             return action.input
-        case SEND_INPUT:
+        case SEND_COMMAND:
             return ""
         default:
             return state
@@ -21,7 +21,7 @@ const sentCommands = (state = [buildCommand("splash", true)], action) => {
     switch(action.type) {
         case CLEAR_HISTORY:
             return []
-        case SEND_INPUT:
+        case SEND_COMMAND:
             return [...state, buildCommand(action.currentCommand, false)]
         default:
             return state

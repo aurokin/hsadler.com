@@ -1,8 +1,4 @@
-import { currentCommandStringSelector } from '../selectors'
-
-const backspaceCode = 8
-const enterCode = 13
-const ignoredInputs = [9, 16, 17, 18, 27, 33, 34, 35, 36, 37, 38, 39, 40, 45, 91, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123]
+import { currentCommandSelector } from '../selectors'
 
 const CLEAR_HISTORY = 'CLEAR_HISTORY'
 const clearHistory = () => ({ type: CLEAR_HISTORY })
@@ -10,11 +6,11 @@ const clearHistory = () => ({ type: CLEAR_HISTORY })
 const NEW_INPUT = 'NEW_INPUT'
 const newInput = input => ({ type: NEW_INPUT, input })
 
-const SEND_INPUT = 'SEND_INPUT'
-const sendCommand = currentCommand => ({ type: SEND_INPUT, currentCommand })
+const SEND_COMMAND = 'SEND_COMMAND'
+const sendCommand = currentCommand => ({ type: SEND_COMMAND, currentCommand })
 
 const submitInput = () => (dispatch, getState) => {
-    const cmd = currentCommandStringSelector(getState())
+    const cmd = currentCommandSelector(getState())
 
     if (cmd.toLowerCase() === "cls" || cmd.toLowerCase() === "clear") {
         dispatch(clearHistory())
@@ -31,7 +27,7 @@ const updateInput = input => dispatch => {
 export {
     CLEAR_HISTORY,
     NEW_INPUT,
-    SEND_INPUT,
+    SEND_COMMAND,
     newInput,
     submitInput,
 }
