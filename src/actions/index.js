@@ -9,6 +9,9 @@ const newInput = input => ({ type: NEW_INPUT, input })
 const SEND_COMMAND = 'SEND_COMMAND'
 const sendCommand = currentCommand => ({ type: SEND_COMMAND, currentCommand })
 
+const REFOCUS = 'REFOCUS'
+const refocus = () => ({ type: REFOCUS })
+
 const submitCommand = () => (dispatch, getState) => {
     const cmd = currentCommandSelector(getState())
 
@@ -22,7 +25,9 @@ const submitCommand = () => (dispatch, getState) => {
 export {
     CLEAR_HISTORY,
     NEW_INPUT,
+    REFOCUS,
     SEND_COMMAND,
     newInput,
+    refocus,
     submitCommand,
 }

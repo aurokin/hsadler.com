@@ -8,7 +8,7 @@ class App extends React.Component {
 
     render() {
         return(
-            <div className="appWrapper">
+            <div className="appWrapper" onClick={this.props.refocus}>
                 <TerminalWrapper/>
             </div>
         )

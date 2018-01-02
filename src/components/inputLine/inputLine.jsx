@@ -6,7 +6,7 @@ class InputLine extends React.Component {
     }
 
     render() {
-        const content = this.props.commandInput ? <ActiveLine content={this.props.content} submitCommand={this.props.submitCommand} updateInput={this.props.updateInput}/> : <div className="content">{ this.props.content }</div>
+        const content = this.props.commandInput ? <ActiveLine content={this.props.content} refocusCount={this.props.refocusCount} submitCommand={this.props.submitCommand} updateInput={this.props.updateInput}/> : <div className="content">{ this.props.content }</div>
 
         return (
             <div className={`inputLine ${this.props.hidden ? 'hidden' : ''}`}>
