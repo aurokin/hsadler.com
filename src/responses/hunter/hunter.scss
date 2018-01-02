@@ -3,14 +3,29 @@
     display: flex;
     margin: 10px 0px;
 
+    @include mobile {
+        flex-direction: column;
+    }
+
     .picture {
         height: 478px;
         width: 300px;
+
+        @include mobile {
+            margin: 0 0 10px 0;
+        }
     }
 
     .content {
-        margin: 0 0 0 10px;
-        width: calc(100% - 320px);
+        @include mobile {
+            margin: 0;
+            width: 100%;
+        }
+
+        @include tabletUp {
+            margin: 0 0 0 10px;
+            width: calc(100% - 320px);
+        }
 
         span {
             font-weight: bold;

@@ -1,6 +1,14 @@
 $fa-font-path: "~font-awesome/fonts";
 @import '~font-awesome/scss/font-awesome.scss';
 
+@mixin mobile {
+    @media (max-width: 767px) { @content; }
+}
+
+@mixin tabletUp {
+    @media (min-width: 768px) { @content; }
+}
+
 @import '../inputLine/inputLine';
 @import '../terminal/terminal';
 @import '../../blogs/blogPost';
