@@ -6,7 +6,7 @@ class InputLine extends React.Component {
     }
 
     render() {
-        const content = this.props.commandInput ? <ActiveLine content={this.props.content} submitInput={this.props.submitInput} updateInput={this.props.updateInput}/> : <div className="content">{ this.props.content }</div>
+        const content = this.props.commandInput ? <ActiveLine content={this.props.content} submitCommand={this.props.submitCommand} updateInput={this.props.updateInput}/> : <div className="content">{ this.props.content }</div>
 
         return (
             <div className={`inputLine ${this.props.hidden ? 'hidden' : ''}`}>
@@ -36,7 +36,7 @@ class ActiveLine extends React.Component {
 
     submit(e) {
         e.preventDefault()
-        this.props.submitInput()
+        this.props.submitCommand()
     }
 
     render() {

@@ -1,7 +1,7 @@
 import { connect } from 'react-redux'
 import InputLine from '../components/inputLine/inputLine'
 import { currentCommandSelector } from '../selectors'
-import { newInput, submitInput } from '../actions'
+import { newInput, submitCommand } from '../actions'
 
 const mapStateToProps = state => ({
     commandInput: true,
@@ -9,7 +9,7 @@ const mapStateToProps = state => ({
 })
 
 const mapDispatchToProps = dispatch => ({
-    submitInput: () => dispatch(submitInput()),
+    submitCommand: () => dispatch(submitCommand()),
     updateInput: e => dispatch(newInput(e.target.value))
 })
 
