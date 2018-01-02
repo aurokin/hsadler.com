@@ -1,6 +1,7 @@
 import { connect } from 'react-redux'
 import InputLine from '../components/inputLine/inputLine'
 import { currentCommandStringSelector } from '../selectors'
+import { newInput, submitInput } from '../actions'
 
 const mapStateToProps = state => ({
     commandInput: true,
@@ -8,7 +9,8 @@ const mapStateToProps = state => ({
 })
 
 const mapDispatchToProps = dispatch => ({
-    verifyInput: (code, input) => dispatch(verifyInput(code, input)),
+    submitInput: () => dispatch(submitInput()),
+    updateInput: e => dispatch(newInput(e.target.value))
 })
 
 const CommandInputWrapper = connect(mapStateToProps, mapDispatchToProps)(InputLine)

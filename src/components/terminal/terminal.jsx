@@ -29,7 +29,7 @@ class Terminal extends React.Component {
             <div className="terminal">
                 { display }
                 <CommandInputWrapper/>
-                <div className="hiddenBottom" ref={hb => { this.hb = hb }}></div>
+                <div ref={hb => { this.hb = hb }}></div>
             </div>
         )
     }

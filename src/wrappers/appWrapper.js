@@ -4,9 +4,7 @@ import { verifyInput } from '../actions'
 
 const mapStateToProps = state => ({})
 
-const mapDispatchToProps = dispatch => ({
-    verifyInput: (code, input) => dispatch(verifyInput(code, input)),
-})
+const mapDispatchToProps = dispatch => ({})
 
 const AppWrapper = connect(mapStateToProps, mapDispatchToProps)(App)
 

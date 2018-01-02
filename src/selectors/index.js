@@ -5,7 +5,7 @@ const sentCommandsSelector = state => state.sentCommands
 
 const currentCommandStringSelector = createSelector(
     currentCommandSelector,
-    currentCommand => currentCommand.join('')
+    currentCommand => currentCommand
 )
 
 export {

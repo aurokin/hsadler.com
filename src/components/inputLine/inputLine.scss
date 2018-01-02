@@ -9,6 +9,15 @@
 .inputLine {
     display: block;
 
+    form {
+        display: inline-block;
+        width: calc(100% - 24px);
+
+        .content {
+            width: 100%;
+        }
+    }
+
     .prefix {
         display: inline-block;
         vertical-align: top;
@@ -20,23 +29,16 @@
     }
 
     .content {
+        background-color: #232323;
+        border: 0;
+        color: #ffffff;
         display: inline-block;
         margin-left: 5px;
+        padding: 0;
         width: calc(100% - 24px);
-        word-wrap: break-word;
-    }
 
-    .commandInputContent {
-        &:after {
-            animation-duration: 2s;
-            animation-name: inputLinkBlink;
-            animation-iteration-count: infinite;
-            background-color: #ffffff;
-            content: "";
-            display: inline-block;
-            height: 1px;
-            margin-left: 2px;
-            width: 10px;
+        &:focus {
+            outline-width: 0;
         }
     }
 }

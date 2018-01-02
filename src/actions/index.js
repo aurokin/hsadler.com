@@ -10,31 +10,28 @@ const clearHistory = () => ({ type: CLEAR_HISTORY })
 const NEW_INPUT = 'NEW_INPUT'
 const newInput = input => ({ type: NEW_INPUT, input })
 
-const REMOVE_INPUT = 'REMOVE_INPUT'
-const removeInput = () => ({ type: REMOVE_INPUT })
-
 const SEND_INPUT = 'SEND_INPUT'
 const sendCommand = currentCommand => ({ type: SEND_INPUT, currentCommand })
 
-const verifyInput = (code, input) => (dispatch, getState) => {
-    if (code === backspaceCode) {
-        dispatch(removeInput())
-    } else if (code === enterCode) {
-        const cmd = currentCommandStringSelector(getState())
-        if (cmd.toLowerCase() === "cls" || cmd.toLowerCase() == "clear") {
-            dispatch(clearHistory())
-        } else {
-            dispatch(sendCommand(cmd))
-        }
-    } else if (!ignoredInputs.includes(code)) {
-        dispatch(newInput(input))
+const submitInput = () => (dispatch, getState) => {
+    const cmd = currentCommandStringSelector(getState())
+
+    if (cmd.toLowerCase() === "cls" || cmd.toLowerCase() === "clear") {
+        dispatch(clearHistory())
+    } else {
+        dispatch(sendCommand(cmd))
     }
+}
+
+const updateInput = input => dispatch => {
+    console.log(input)
+    dispatch(newInput(input))
 }
 
 export {
     CLEAR_HISTORY,
     NEW_INPUT,
-    REMOVE_INPUT,
     SEND_INPUT,
-    verifyInput,
+    newInput,
+    submitInput,
 }
