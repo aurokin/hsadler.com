@@ -1,3 +1,4 @@
+import { push } from 'react-router-redux'
 import { currentCommandSelector } from '../selectors'
 
 const CLEAR_HISTORY = 'CLEAR_HISTORY'
@@ -13,14 +14,18 @@ const REFOCUS = 'REFOCUS'
 const refocus = () => ({ type: REFOCUS })
 
 const submitCommand = () => (dispatch, getState) => {
-    const cmd = currentCommandSelector(getState())
+    const cmd = currentCommandSelector(getState()).trim()
 
     if (cmd.toLowerCase() === "cls" || cmd.toLowerCase() === "clear") {
         dispatch(clearHistory())
+        dispatch(push('/'))
     } else {
         dispatch(sendCommand(cmd))
+        dispatch(push(urlify(cmd)))
     }
 }
+
+const urlify = cmd => `/${cmd.replace(/ /g, '/')}`
 
 export {
     CLEAR_HISTORY,
@@ -29,5 +34,6 @@ export {
     SEND_COMMAND,
     newInput,
     refocus,
+    sendCommand,
     submitCommand,
 }

@@ -35,7 +35,7 @@ const BlogSplash = ({ blogPosts }) => {
     return (
         <div>
             { posts }
-            <div>Enter Blog Id With Command, Example 'blog 1'</div>
+            <div>Enter Blog Id With Command, Example 'blogs 1'</div>
         </div>
         
     )

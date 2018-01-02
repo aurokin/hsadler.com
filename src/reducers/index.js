@@ -37,8 +37,8 @@ const sentCommands = (state = [buildCommand("splash", true)], action) => {
     }
 }
 
-export default combineReducers({
+export default {
     currentCommand,
     refocusCount,
     sentCommands,
-})
+}

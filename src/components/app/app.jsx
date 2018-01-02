@@ -6,6 +6,13 @@ class App extends React.Component {
         super(props)
     }
 
+    componentDidMount() {
+        const path = this.props.location.pathname
+        if (path !== "/") {
+            this.props.sendCommand(path.replace(/\//g, " ").trim())
+        }
+    }
+
     render() {
         return(
             <div className="appWrapper" onClick={this.props.refocus}>
