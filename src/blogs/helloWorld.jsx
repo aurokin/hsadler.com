@@ -1,8 +1,6 @@
 import React from 'react'
 
-const content = [
-    <p key={1}>Hey my name's Hunter Sadler and this is my first post</p>,
-]
+const content = <div className="content"><p>Hey my name's Hunter Sadler and this is my first post</p></div>
 
 const HelloWorld = {
     content,
