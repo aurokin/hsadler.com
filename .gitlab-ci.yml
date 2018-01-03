@@ -1,0 +1,10 @@
+deploy:
+  image: nikolaik/python-nodejs:latest
+  script:
+  - pip install awscli
+  - npm install
+  - npm run build
+  - aws s3 rm s3://hsadler.com --recursive
+  - aws s3 cp ./build/ s3://hsadler.com --recursive
+  only:
+  - master
