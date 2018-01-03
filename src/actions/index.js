@@ -1,3 +1,4 @@
+import ReactGA from 'react-ga'
 import { push } from 'react-router-redux'
 import { currentCommandSelector } from '../selectors'
 
@@ -23,6 +24,8 @@ const submitCommand = () => (dispatch, getState) => {
         dispatch(sendCommand(cmd))
         dispatch(push(urlify(cmd)))
     }
+
+    ReactGA.pageview(window.location.hash)
 }
 
 const urlify = cmd => `/${cmd.replace(/ /g, '/')}`
