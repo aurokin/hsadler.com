@@ -14,7 +14,10 @@ const Splash = () => (
         <div>/ __|/ _` |/ _` | |/ _ \ '__|</div>
         <div>\__ \ (_| | (_| | |  __/ |</div>
         <div>|___/\__,_|\__,_|_|\___|_|</div>
-        <div className="suggestion">Type 'help' to being your adventure</div>           
+        <div className="suggestion">
+            <div>Version: { applicationVersion }</div>
+            <div>Type 'help' to being your adventure</div>
+        </div>
     </div>
 )
 

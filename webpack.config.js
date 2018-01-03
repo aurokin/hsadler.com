@@ -3,6 +3,7 @@ const extractTextPlugin = require('extract-text-webpack-plugin')
 const htmlWebpackPlugin = require('html-webpack-plugin')
 const webpack = require('webpack')
 const path = require('path')
+const package = require('./package.json')
 
 const extractCSS = new extractTextPlugin('library.[chunkhash].css')
 const extractSCSS = new extractTextPlugin('app.[chunkhash].css')
@@ -45,7 +46,10 @@ const config = {
 }
 
 if (isProd) {
-  config.plugins.push(new webpack.DefinePlugin({ 'process.env.NODE_ENV': JSON.stringify('production') }))
+  config.plugins.push(new webpack.DefinePlugin({ 
+    'process.env.NODE_ENV': JSON.stringify('production'),
+    'applicationVersion': JSON.stringify(package.version) 
+  }))
   config.plugins.push(new webpack.optimize.UglifyJsPlugin())
   config.plugins.push(new webpack.HashedModuleIdsPlugin())
   config.plugins.push(new webpack.optimize.CommonsChunkPlugin({
@@ -59,6 +63,9 @@ if (isProd) {
 
   config.devtool = "source-map"
 } else {
+  config.plugins.push(new webpack.DefinePlugin({ 
+    'applicationVersion': JSON.stringify(package.version) 
+  }))
   config.plugins.push(new webpack.NamedModulesPlugin())
   config.module.rules.push({test: /\.css$/, use: ['style-loader', 'css-loader']})
   config.module.rules.push({test: /\.scss$/, use: ['style-loader', 'css-loader', 'sass-loader']})
