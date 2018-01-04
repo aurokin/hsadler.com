@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Hello World Renders Properly 1`] = `
+<div
+  className="blogPost"
+>
+  <div
+    className="title"
+  >
+    Hello World
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      Hey my name's Hunter Sadler and this is my first post
+    </p>
+  </div>
+  <div
+    className="date"
+  >
+    Hunter Sadler, 
+    12/27/2017
+  </div>
+</div>
+`;
