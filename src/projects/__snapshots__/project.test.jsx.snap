@@ -1,0 +1,245 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GottaGoFast Renders Properly 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="https://www.curseforge.com/wow/addons/gottagofast"
+    >
+      GottaGoFast
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/gottagofast"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      GottaGoFast is a WoW Mythic+ AddOn, written in Lua on top of Ace3
+    </p>
+    <p>
+      The original addon stems from a WeakAura I re-wrote during WoD
+    </p>
+    <p>
+      After testing throughout Legion Beta it was one of the first Mythic+ AddOns available
+    </p>
+    <p>
+      Its ability to count deaths, show +2/+3 timers, and display mob count in tooltips are all notable features
+    </p>
+    <p>
+      However one of the most useful features to me is its ability to start the timer at 0, and record key event timings
+    </p>
+    <p>
+      This data can be used when planning speedruns, or high pushes
+    </p>
+    <p>
+      One of my favorite features is GottaGoFastHistory, /ggfh
+    </p>
+    <p>
+      This feature records your runs, and displays all your information to be accessed anytime
+    </p>
+    <p>
+      This feature also powers the "new record" text box at the start, and end of runs
+    </p>
+  </div>
+</div>
+`;
+
+exports[`HC Bot Renders Properly 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="#"
+    >
+      HC Bot
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/hc-bot"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      HC Bot is a Discord Bot
+    </p>
+    <p>
+      Its primary purpose is to report new Applications from the HC Website
+    </p>
+    <p>
+      HC Bot can also read messages in certain channels and reply with pre-programmed responses
+    </p>
+    <p>
+      The HC website backend fills an amazon simple queue when ever a new application is submitted
+    </p>
+    <p>
+      Every 5 minutes it reads the queue, and then creates a message in a special application discord channel
+    </p>
+  </div>
+</div>
+`;
+
+exports[`HC Toolkit Renders Properly 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="https://www.curseforge.com/wow/addons/hctoolkit"
+    >
+      HC Toolkit
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/hc-toolkit"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      HC Toolkit is HC's WoW Raiding Addon
+    </p>
+    <p>
+      The Addon is coded in Lua on top of Ace3
+    </p>
+    <p>
+      It maintains group information, like each players unit ID, name, class, and spec
+    </p>
+    <p>
+      This makes it easy to add additional boss modules without re-writing boilerplate code like you typically would with custom WeakAuras
+    </p>
+    <p>
+      Some notable uses are Maiden Soak Assignments, Avatar Soak Assignments, KJ Soak Tracking, and Argus Burst / Bomb Marking
+    </p>
+    <p>
+      So far Antorus has not required much custom code!
+    </p>
+  </div>
+</div>
+`;
+
+exports[`HSadler.com Renders Properly 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="http://hsadler.com"
+    >
+      HSadler.com
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/hsadler"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      Well, this is awkard, you're already on HSadler.com
+    </p>
+    <p>
+      Its used as a personal website, resume, blog and more, just type 'help'
+    </p>
+    <p>
+      Its built on React, and Redux built together with Webpack and Babel
+    </p>
+    <p>
+      Currently its hosted in an AWS S3 Bucket
+    </p>
+    <p>
+      Go Explore!!!
+    </p>
+  </div>
+</div>
+`;
+
+exports[`HealerChat.com Renders Properly 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="http://healerchat.com"
+    >
+      HealerChat.com
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/hc"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      Healerchat.com is the main website for HC
+    </p>
+    <p>
+      HC is a WoW raiding guild on Burning Legion US
+    </p>
+    <p>
+      It features support for Blog Posts, Applications, Roster, and Recruitment
+    </p>
+    <p>
+      Backend: NodeJS, Express, Sequelize
+    </p>
+    <p>
+      Frontend: React, Redux, PivotalUI
+    </p>
+    <p>
+      Its Battle.net integration is notable
+    </p>
+    <p>
+      The site pulls character data from the Battle.net API
+    </p>
+    <p>
+      This data is used for applications, and the roster
+    </p>
+  </div>
+</div>
+`;
