@@ -1,0 +1,123 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Blog Post Renders Help For Invalid Id 1`] = `
+<div>
+  <div>
+    1
+    ) 
+    GottaGoFast
+  </div>
+  <div>
+    2
+    ) 
+    HC Bot
+  </div>
+  <div>
+    3
+    ) 
+    HC Toolkit
+  </div>
+  <div>
+    4
+    ) 
+    HealerChat.com
+  </div>
+  <div>
+    5
+    ) 
+    HSadler.com
+  </div>
+  <div>
+    Enter Project Id With Command, Example 'projects 1'
+  </div>
+</div>
+`;
+
+exports[`Blog Post Renders Help For Missing Id 1`] = `
+<div>
+  <div>
+    1
+    ) 
+    GottaGoFast
+  </div>
+  <div>
+    2
+    ) 
+    HC Bot
+  </div>
+  <div>
+    3
+    ) 
+    HC Toolkit
+  </div>
+  <div>
+    4
+    ) 
+    HealerChat.com
+  </div>
+  <div>
+    5
+    ) 
+    HSadler.com
+  </div>
+  <div>
+    Enter Project Id With Command, Example 'projects 1'
+  </div>
+</div>
+`;
+
+exports[`Blog Post Renders Valid Post 1`] = `
+<div
+  className="project"
+>
+  <div
+    className="title"
+  >
+    <a
+      href="https://www.curseforge.com/wow/addons/gottagofast"
+    >
+      GottaGoFast
+    </a>
+     
+    <a
+      href="https://gitlab.com/hsadler/gottagofast"
+    >
+      <i
+        aria-hidden="true"
+        className="fa fa-gitlab"
+      />
+    </a>
+  </div>
+  <div
+    className="content"
+  >
+    <p>
+      GottaGoFast is a WoW Mythic+ AddOn, written in Lua on top of Ace3
+    </p>
+    <p>
+      The original addon stems from a WeakAura I re-wrote during WoD
+    </p>
+    <p>
+      After testing throughout Legion Beta it was one of the first Mythic+ AddOns available
+    </p>
+    <p>
+      Its ability to count deaths, show +2/+3 timers, and display mob count in tooltips are all notable features
+    </p>
+    <p>
+      However one of the most useful features to me is its ability to start the timer at 0, and record key event timings
+    </p>
+    <p>
+      This data can be used when planning speedruns, or high pushes
+    </p>
+    <p>
+      One of my favorite features is GottaGoFastHistory, /ggfh
+    </p>
+    <p>
+      This feature records your runs, and displays all your information to be accessed anytime
+    </p>
+    <p>
+      This feature also powers the "new record" text box at the start, and end of runs
+    </p>
+  </div>
+</div>
+`;
