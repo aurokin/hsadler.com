@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Input Line Displays Content In Div For None Command Inputs 1`] = `
+<div
+  className="inputLine "
+>
+  <div
+    className="prefix"
+  >
+    <span
+      className="location"
+    >
+      ~
+    </span>
+    <span
+      className="userType"
+    >
+      $
+    </span>
+  </div>
+  <div
+    className="content"
+  >
+    Hi Ya!
+  </div>
+</div>
+`;
+
+exports[`Input Line Hides On Prop 1`] = `
+<div
+  className="inputLine hidden"
+>
+  <div
+    className="prefix"
+  >
+    <span
+      className="location"
+    >
+      ~
+    </span>
+    <span
+      className="userType"
+    >
+      $
+    </span>
+  </div>
+  <div
+    className="content"
+  />
+</div>
+`;
