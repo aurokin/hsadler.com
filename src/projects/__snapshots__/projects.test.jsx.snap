@@ -25,6 +25,11 @@ exports[`Blog Post Renders Help For Invalid Id 1`] = `
   <div>
     5
     ) 
+    HearthQuiz.me
+  </div>
+  <div>
+    6
+    ) 
     HSadler.com
   </div>
   <div>
@@ -57,6 +62,11 @@ exports[`Blog Post Renders Help For Missing Id 1`] = `
   </div>
   <div>
     5
+    ) 
+    HearthQuiz.me
+  </div>
+  <div>
+    6
     ) 
     HSadler.com
   </div>
