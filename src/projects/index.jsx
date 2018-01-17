@@ -3,6 +3,7 @@ import GottaGoFast from './gottaGoFast'
 import HcBot from './hcBot'
 import HcToolkit from './hcToolkit'
 import Healerchat from './healerchat'
+import HearthQuiz from './hearthquiz'
 import HSadler from './hsadler'
 import Project from './project'
 
@@ -15,7 +16,8 @@ class Projects extends React.Component {
             "2": HcBot,
             "3": HcToolkit,
             "4": Healerchat,
-            "5": HSadler,
+            "5": HearthQuiz,
+            "6": HSadler,
         }
 
         this.findProject = this.findProject.bind(this)
