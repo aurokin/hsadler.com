@@ -31,6 +31,7 @@ const config = {
       template: path.resolve(__dirname, 'src/components/app/app.pug')
     }),
     new copyWebpackPlugin([{ from: path.resolve(__dirname, 'src/images'), to: 'images' }]),
+    new copyWebpackPlugin([{ from: path.resolve(__dirname, 'src/static'), to: 'static' }]),
     extractCSS,
     extractSCSS,
   ],

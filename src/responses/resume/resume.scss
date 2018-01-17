@@ -4,6 +4,12 @@
     }
 
     .resumeSection {
+        .description {
+            ul {
+                margin-left: 5px;
+            }
+        }
+
         .name {
             font-weight: bold;
         }
@@ -13,7 +19,7 @@
         }
     }
 
-    .opener, .title, .resumeSection {
+    .opener, .title, .resumeSection, .ps {
         margin: 0 0 5px 0;
     }
 
