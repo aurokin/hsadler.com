@@ -6,7 +6,8 @@ const content = <div className="content">
     <p>It maintains group information, like each players unit ID, name, class, and spec</p>
     <p>This makes it easy to add additional boss modules without re-writing boilerplate code like you typically would with custom WeakAuras</p>
     <p>Some notable uses are Maiden Soak Assignments, Avatar Soak Assignments, KJ Soak Tracking, and Argus Burst / Bomb Marking</p>
-    <p>So far Antorus has not required much custom code!</p>
+    <p>Antorus did not require much custom code!</p>
+    <p>At the moment this project has been placed on hold, it may be revived at a later date!</p>
 </div>
 
 const HcToolkit = {

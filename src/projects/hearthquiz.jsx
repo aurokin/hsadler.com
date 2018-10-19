@@ -11,6 +11,7 @@ const content = <div className="content">
     </ul>
     <p>This site is currently a WIP with only the FrontEnd considered unfinished</p>
     <p>Everything is hosted in AWS in either S3 Buckets or EC2 instances driven by ElasticBean</p>
+    <p>This project has been placed on hold! It may be revived at a later date</p>
 </div>
 
 const HearthQuiz = {
